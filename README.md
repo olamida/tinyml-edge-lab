@@ -54,7 +54,7 @@ inference with TFLite-style int32 multiplier + shift requantisation) -> `codegen
 
 1. **int8 and even 4-bit post-training quantisation are free** on this task (within the intervals); 3-bit loses ~2 points; **2-bit post-training collapses to 51%**, but **quantisation-aware training recovers it to 95%**.
 2. **The real risk was distribution shift, not bit width.** Doubling the sensor noise at test time drops *every* model, float included, to ~33% (chance is 25%). Training with noise-augmented data restores 96% (float) and 95% (3-bit QAT). Lesson: validate under realistic shift before optimising bits.
-3. **Footprint, compile-only (`-Os`, generated model for seed 0, 380 parameters, 352 MACs/inference):** 936 B code+weights on Cortex-M33 with **no library calls**; 872 B on Cortex-M0+ but with **three 64-bit helper calls** (`__aeabi_lmul/lasr/llsl`) from the 64-bit requantisation; 1412 B on AVR with `__muldi3`. Packing weights would need 176 B (4-bit) or 88 B (2-bit) instead of 352 B (int8); the C here stores one weight per byte, so the packed numbers are computed, not measured.
+3. **Footprint, compile-only (`-Os`, generated model for seed 0, 380 parameters, 352 MACs/inference):** 936 B code+weights on Cortex-M33 with **no library calls**; 872 B on Cortex-M0+ but with **three 64-bit helper calls** (`__aeabi_lmul/lasr/llsl`) from the 64-bit requantisation; 1412 B on AVR with `__muldi3`. Byte counts depend on the clang version. Packing weights would need 176 B (4-bit) or 88 B (2-bit) instead of 352 B (int8); the C here stores one weight per byte, so the packed numbers are computed, not measured.
 4. C inference equals the Python integer reference **exactly** on 150 random samples at 8 and 4 bits plus saturated extreme inputs (tests).
 
 ## Limitations
