@@ -1,0 +1,4 @@
+target,text_plus_rodata_bytes,bss_bytes,helper_symbols,params,macs_per_inference,weights_flash_bytes_int8,weights_flash_bytes_packed_4bit,weights_flash_bytes_packed_2bit
+Cortex-M33,936,32,,380,352,352,176,88
+Cortex-M0+,872,32,__aeabi_lasr __aeabi_llsl __aeabi_lmul,380,352,352,176,88
+ATmega328P (AVR),1412,32,__muldi3 __mulsi3,380,352,352,176,88

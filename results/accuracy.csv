@@ -1,0 +1,441 @@
+seed,test,method,bits,acc
+0,clean,float,32,0.99
+0,shifted(noise x2),float,32,0.32666666666666666
+0,clean,PTQ,8,0.9916666666666667
+0,shifted(noise x2),PTQ,8,0.32666666666666666
+0,clean,PTQ,6,0.9916666666666667
+0,shifted(noise x2),PTQ,6,0.3433333333333333
+0,clean,PTQ,4,0.99
+0,shifted(noise x2),PTQ,4,0.365
+0,clean,PTQ,3,0.9883333333333333
+0,shifted(noise x2),PTQ,3,0.35
+0,clean,PTQ,2,0.4816666666666667
+0,shifted(noise x2),PTQ,2,0.25
+0,clean,QAT,4,0.9916666666666667
+0,shifted(noise x2),QAT,4,0.35
+0,clean,QAT,3,0.99
+0,shifted(noise x2),QAT,3,0.36833333333333335
+0,clean,QAT,2,0.9733333333333334
+0,shifted(noise x2),QAT,2,0.3416666666666667
+0,clean,float+noise-aug,32,0.9783333333333334
+0,shifted(noise x2),float+noise-aug,32,0.95
+0,clean,QAT+noise-aug,3,0.97
+0,shifted(noise x2),QAT+noise-aug,3,0.9466666666666667
+1,clean,float,32,0.99
+1,shifted(noise x2),float,32,0.31333333333333335
+1,clean,PTQ,8,0.99
+1,shifted(noise x2),PTQ,8,0.315
+1,clean,PTQ,6,0.9883333333333333
+1,shifted(noise x2),PTQ,6,0.315
+1,clean,PTQ,4,0.9816666666666667
+1,shifted(noise x2),PTQ,4,0.3466666666666667
+1,clean,PTQ,3,0.9816666666666667
+1,shifted(noise x2),PTQ,3,0.2816666666666667
+1,clean,PTQ,2,0.38666666666666666
+1,shifted(noise x2),PTQ,2,0.27
+1,clean,QAT,4,0.99
+1,shifted(noise x2),QAT,4,0.41833333333333333
+1,clean,QAT,3,0.99
+1,shifted(noise x2),QAT,3,0.365
+1,clean,QAT,2,0.9716666666666667
+1,shifted(noise x2),QAT,2,0.5333333333333333
+1,clean,float+noise-aug,32,0.985
+1,shifted(noise x2),float+noise-aug,32,0.965
+1,clean,QAT+noise-aug,3,0.9816666666666667
+1,shifted(noise x2),QAT+noise-aug,3,0.9566666666666667
+2,clean,float,32,0.9833333333333333
+2,shifted(noise x2),float,32,0.36
+2,clean,PTQ,8,0.985
+2,shifted(noise x2),PTQ,8,0.3616666666666667
+2,clean,PTQ,6,0.985
+2,shifted(noise x2),PTQ,6,0.36333333333333334
+2,clean,PTQ,4,0.9866666666666667
+2,shifted(noise x2),PTQ,4,0.37
+2,clean,PTQ,3,0.98
+2,shifted(noise x2),PTQ,3,0.37
+2,clean,PTQ,2,0.5716666666666667
+2,shifted(noise x2),PTQ,2,0.255
+2,clean,QAT,4,0.985
+2,shifted(noise x2),QAT,4,0.28833333333333333
+2,clean,QAT,3,0.9883333333333333
+2,shifted(noise x2),QAT,3,0.3983333333333333
+2,clean,QAT,2,0.9683333333333334
+2,shifted(noise x2),QAT,2,0.3016666666666667
+2,clean,float+noise-aug,32,0.9783333333333334
+2,shifted(noise x2),float+noise-aug,32,0.9466666666666667
+2,clean,QAT+noise-aug,3,0.985
+2,shifted(noise x2),QAT+noise-aug,3,0.9466666666666667
+3,clean,float,32,0.9916666666666667
+3,shifted(noise x2),float,32,0.4683333333333333
+3,clean,PTQ,8,0.9933333333333333
+3,shifted(noise x2),PTQ,8,0.47
+3,clean,PTQ,6,0.995
+3,shifted(noise x2),PTQ,6,0.48333333333333334
+3,clean,PTQ,4,0.99
+3,shifted(noise x2),PTQ,4,0.4716666666666667
+3,clean,PTQ,3,0.9116666666666666
+3,shifted(noise x2),PTQ,3,0.47
+3,clean,PTQ,2,0.67
+3,shifted(noise x2),PTQ,2,0.5733333333333334
+3,clean,QAT,4,0.9933333333333333
+3,shifted(noise x2),QAT,4,0.36833333333333335
+3,clean,QAT,3,0.9933333333333333
+3,shifted(noise x2),QAT,3,0.33666666666666667
+3,clean,QAT,2,0.9933333333333333
+3,shifted(noise x2),QAT,2,0.25
+3,clean,float+noise-aug,32,0.99
+3,shifted(noise x2),float+noise-aug,32,0.965
+3,clean,QAT+noise-aug,3,0.9883333333333333
+3,shifted(noise x2),QAT+noise-aug,3,0.9566666666666667
+4,clean,float,32,0.9933333333333333
+4,shifted(noise x2),float,32,0.5016666666666667
+4,clean,PTQ,8,0.9916666666666667
+4,shifted(noise x2),PTQ,8,0.5033333333333333
+4,clean,PTQ,6,0.9916666666666667
+4,shifted(noise x2),PTQ,6,0.5016666666666667
+4,clean,PTQ,4,0.9916666666666667
+4,shifted(noise x2),PTQ,4,0.5183333333333333
+4,clean,PTQ,3,0.9916666666666667
+4,shifted(noise x2),PTQ,3,0.49666666666666665
+4,clean,PTQ,2,0.6366666666666667
+4,shifted(noise x2),PTQ,2,0.27666666666666667
+4,clean,QAT,4,0.9916666666666667
+4,shifted(noise x2),QAT,4,0.5133333333333333
+4,clean,QAT,3,0.99
+4,shifted(noise x2),QAT,3,0.47333333333333333
+4,clean,QAT,2,0.7433333333333333
+4,shifted(noise x2),QAT,2,0.4866666666666667
+4,clean,float+noise-aug,32,0.9833333333333333
+4,shifted(noise x2),float+noise-aug,32,0.955
+4,clean,QAT+noise-aug,3,0.985
+4,shifted(noise x2),QAT+noise-aug,3,0.9583333333333334
+5,clean,float,32,0.9816666666666667
+5,shifted(noise x2),float,32,0.27666666666666667
+5,clean,PTQ,8,0.9833333333333333
+5,shifted(noise x2),PTQ,8,0.27666666666666667
+5,clean,PTQ,6,0.98
+5,shifted(noise x2),PTQ,6,0.27166666666666667
+5,clean,PTQ,4,0.97
+5,shifted(noise x2),PTQ,4,0.27
+5,clean,PTQ,3,0.95
+5,shifted(noise x2),PTQ,3,0.2633333333333333
+5,clean,PTQ,2,0.6416666666666667
+5,shifted(noise x2),PTQ,2,0.3283333333333333
+5,clean,QAT,4,0.99
+5,shifted(noise x2),QAT,4,0.25166666666666665
+5,clean,QAT,3,0.985
+5,shifted(noise x2),QAT,3,0.285
+5,clean,QAT,2,0.9733333333333334
+5,shifted(noise x2),QAT,2,0.3466666666666667
+5,clean,float+noise-aug,32,0.9916666666666667
+5,shifted(noise x2),float+noise-aug,32,0.945
+5,clean,QAT+noise-aug,3,0.97
+5,shifted(noise x2),QAT+noise-aug,3,0.9566666666666667
+6,clean,float,32,0.98
+6,shifted(noise x2),float,32,0.28
+6,clean,PTQ,8,0.9816666666666667
+6,shifted(noise x2),PTQ,8,0.275
+6,clean,PTQ,6,0.9816666666666667
+6,shifted(noise x2),PTQ,6,0.2866666666666667
+6,clean,PTQ,4,0.9866666666666667
+6,shifted(noise x2),PTQ,4,0.2733333333333333
+6,clean,PTQ,3,0.9466666666666667
+6,shifted(noise x2),PTQ,3,0.47833333333333333
+6,clean,PTQ,2,0.4266666666666667
+6,shifted(noise x2),PTQ,2,0.23833333333333334
+6,clean,QAT,4,0.985
+6,shifted(noise x2),QAT,4,0.25166666666666665
+6,clean,QAT,3,0.9883333333333333
+6,shifted(noise x2),QAT,3,0.275
+6,clean,QAT,2,0.98
+6,shifted(noise x2),QAT,2,0.45
+6,clean,float+noise-aug,32,0.9933333333333333
+6,shifted(noise x2),float+noise-aug,32,0.9666666666666667
+6,clean,QAT+noise-aug,3,0.9933333333333333
+6,shifted(noise x2),QAT+noise-aug,3,0.945
+7,clean,float,32,0.9966666666666667
+7,shifted(noise x2),float,32,0.25666666666666665
+7,clean,PTQ,8,0.9966666666666667
+7,shifted(noise x2),PTQ,8,0.25666666666666665
+7,clean,PTQ,6,0.995
+7,shifted(noise x2),PTQ,6,0.25333333333333335
+7,clean,PTQ,4,0.995
+7,shifted(noise x2),PTQ,4,0.25333333333333335
+7,clean,PTQ,3,0.9833333333333333
+7,shifted(noise x2),PTQ,3,0.25
+7,clean,PTQ,2,0.6933333333333334
+7,shifted(noise x2),PTQ,2,0.25
+7,clean,QAT,4,0.995
+7,shifted(noise x2),QAT,4,0.25
+7,clean,QAT,3,0.9933333333333333
+7,shifted(noise x2),QAT,3,0.25
+7,clean,QAT,2,0.9966666666666667
+7,shifted(noise x2),QAT,2,0.2633333333333333
+7,clean,float+noise-aug,32,0.98
+7,shifted(noise x2),float+noise-aug,32,0.9566666666666667
+7,clean,QAT+noise-aug,3,0.98
+7,shifted(noise x2),QAT+noise-aug,3,0.9616666666666667
+8,clean,float,32,0.9866666666666667
+8,shifted(noise x2),float,32,0.35
+8,clean,PTQ,8,0.9866666666666667
+8,shifted(noise x2),PTQ,8,0.3416666666666667
+8,clean,PTQ,6,0.9883333333333333
+8,shifted(noise x2),PTQ,6,0.36833333333333335
+8,clean,PTQ,4,0.9883333333333333
+8,shifted(noise x2),PTQ,4,0.38333333333333336
+8,clean,PTQ,3,0.97
+8,shifted(noise x2),PTQ,3,0.455
+8,clean,PTQ,2,0.47333333333333333
+8,shifted(noise x2),PTQ,2,0.29833333333333334
+8,clean,QAT,4,0.99
+8,shifted(noise x2),QAT,4,0.3
+8,clean,QAT,3,0.9866666666666667
+8,shifted(noise x2),QAT,3,0.33666666666666667
+8,clean,QAT,2,0.735
+8,shifted(noise x2),QAT,2,0.485
+8,clean,float+noise-aug,32,0.985
+8,shifted(noise x2),float+noise-aug,32,0.96
+8,clean,QAT+noise-aug,3,0.9666666666666667
+8,shifted(noise x2),QAT+noise-aug,3,0.9683333333333334
+9,clean,float,32,0.9966666666666667
+9,shifted(noise x2),float,32,0.25
+9,clean,PTQ,8,0.9966666666666667
+9,shifted(noise x2),PTQ,8,0.26166666666666666
+9,clean,PTQ,6,0.9966666666666667
+9,shifted(noise x2),PTQ,6,0.26166666666666666
+9,clean,PTQ,4,0.9966666666666667
+9,shifted(noise x2),PTQ,4,0.25166666666666665
+9,clean,PTQ,3,0.985
+9,shifted(noise x2),PTQ,3,0.33
+9,clean,PTQ,2,0.5133333333333333
+9,shifted(noise x2),PTQ,2,0.25
+9,clean,QAT,4,0.9966666666666667
+9,shifted(noise x2),QAT,4,0.25166666666666665
+9,clean,QAT,3,0.9916666666666667
+9,shifted(noise x2),QAT,3,0.25
+9,clean,QAT,2,0.9866666666666667
+9,shifted(noise x2),QAT,2,0.265
+9,clean,float+noise-aug,32,0.995
+9,shifted(noise x2),float+noise-aug,32,0.9616666666666667
+9,clean,QAT+noise-aug,3,0.99
+9,shifted(noise x2),QAT+noise-aug,3,0.9483333333333334
+10,clean,float,32,0.995
+10,shifted(noise x2),float,32,0.36
+10,clean,PTQ,8,0.995
+10,shifted(noise x2),PTQ,8,0.36
+10,clean,PTQ,6,0.995
+10,shifted(noise x2),PTQ,6,0.37
+10,clean,PTQ,4,0.995
+10,shifted(noise x2),PTQ,4,0.3466666666666667
+10,clean,PTQ,3,0.98
+10,shifted(noise x2),PTQ,3,0.27
+10,clean,PTQ,2,0.5
+10,shifted(noise x2),PTQ,2,0.2866666666666667
+10,clean,QAT,4,0.995
+10,shifted(noise x2),QAT,4,0.27166666666666667
+10,clean,QAT,3,0.9916666666666667
+10,shifted(noise x2),QAT,3,0.44333333333333336
+10,clean,QAT,2,0.9483333333333334
+10,shifted(noise x2),QAT,2,0.265
+10,clean,float+noise-aug,32,0.9866666666666667
+10,shifted(noise x2),float+noise-aug,32,0.9733333333333334
+10,clean,QAT+noise-aug,3,0.9633333333333334
+10,shifted(noise x2),QAT+noise-aug,3,0.9566666666666667
+11,clean,float,32,0.9933333333333333
+11,shifted(noise x2),float,32,0.25833333333333336
+11,clean,PTQ,8,0.9916666666666667
+11,shifted(noise x2),PTQ,8,0.25833333333333336
+11,clean,PTQ,6,0.9933333333333333
+11,shifted(noise x2),PTQ,6,0.25666666666666665
+11,clean,PTQ,4,0.99
+11,shifted(noise x2),PTQ,4,0.25333333333333335
+11,clean,PTQ,3,0.9583333333333334
+11,shifted(noise x2),PTQ,3,0.325
+11,clean,PTQ,2,0.25
+11,shifted(noise x2),PTQ,2,0.25
+11,clean,QAT,4,0.995
+11,shifted(noise x2),QAT,4,0.27166666666666667
+11,clean,QAT,3,0.995
+11,shifted(noise x2),QAT,3,0.29833333333333334
+11,clean,QAT,2,0.985
+11,shifted(noise x2),QAT,2,0.49666666666666665
+11,clean,float+noise-aug,32,0.9883333333333333
+11,shifted(noise x2),float+noise-aug,32,0.9633333333333334
+11,clean,QAT+noise-aug,3,0.9833333333333333
+11,shifted(noise x2),QAT+noise-aug,3,0.9583333333333334
+12,clean,float,32,1.0
+12,shifted(noise x2),float,32,0.27
+12,clean,PTQ,8,1.0
+12,shifted(noise x2),PTQ,8,0.27166666666666667
+12,clean,PTQ,6,1.0
+12,shifted(noise x2),PTQ,6,0.2683333333333333
+12,clean,PTQ,4,1.0
+12,shifted(noise x2),PTQ,4,0.2683333333333333
+12,clean,PTQ,3,0.9783333333333334
+12,shifted(noise x2),PTQ,3,0.2966666666666667
+12,clean,PTQ,2,0.605
+12,shifted(noise x2),PTQ,2,0.25333333333333335
+12,clean,QAT,4,1.0
+12,shifted(noise x2),QAT,4,0.2833333333333333
+12,clean,QAT,3,0.9966666666666667
+12,shifted(noise x2),QAT,3,0.4
+12,clean,QAT,2,0.9816666666666667
+12,shifted(noise x2),QAT,2,0.30833333333333335
+12,clean,float+noise-aug,32,0.9866666666666667
+12,shifted(noise x2),float+noise-aug,32,0.9633333333333334
+12,clean,QAT+noise-aug,3,0.965
+12,shifted(noise x2),QAT+noise-aug,3,0.9283333333333333
+13,clean,float,32,0.9866666666666667
+13,shifted(noise x2),float,32,0.27166666666666667
+13,clean,PTQ,8,0.99
+13,shifted(noise x2),PTQ,8,0.2733333333333333
+13,clean,PTQ,6,0.9866666666666667
+13,shifted(noise x2),PTQ,6,0.27666666666666667
+13,clean,PTQ,4,0.9883333333333333
+13,shifted(noise x2),PTQ,4,0.27166666666666667
+13,clean,PTQ,3,0.9383333333333334
+13,shifted(noise x2),PTQ,3,0.3433333333333333
+13,clean,PTQ,2,0.27666666666666667
+13,shifted(noise x2),PTQ,2,0.25
+13,clean,QAT,4,0.9883333333333333
+13,shifted(noise x2),QAT,4,0.2783333333333333
+13,clean,QAT,3,0.99
+13,shifted(noise x2),QAT,3,0.3016666666666667
+13,clean,QAT,2,0.9716666666666667
+13,shifted(noise x2),QAT,2,0.375
+13,clean,float+noise-aug,32,0.9783333333333334
+13,shifted(noise x2),float+noise-aug,32,0.9516666666666667
+13,clean,QAT+noise-aug,3,0.9716666666666667
+13,shifted(noise x2),QAT+noise-aug,3,0.9433333333333334
+14,clean,float,32,0.99
+14,shifted(noise x2),float,32,0.3
+14,clean,PTQ,8,0.99
+14,shifted(noise x2),PTQ,8,0.3
+14,clean,PTQ,6,0.99
+14,shifted(noise x2),PTQ,6,0.30666666666666664
+14,clean,PTQ,4,0.99
+14,shifted(noise x2),PTQ,4,0.2783333333333333
+14,clean,PTQ,3,0.9716666666666667
+14,shifted(noise x2),PTQ,3,0.29333333333333333
+14,clean,PTQ,2,0.6316666666666667
+14,shifted(noise x2),PTQ,2,0.435
+14,clean,QAT,4,0.9916666666666667
+14,shifted(noise x2),QAT,4,0.29833333333333334
+14,clean,QAT,3,0.99
+14,shifted(noise x2),QAT,3,0.37
+14,clean,QAT,2,0.9933333333333333
+14,shifted(noise x2),QAT,2,0.34
+14,clean,float+noise-aug,32,0.9866666666666667
+14,shifted(noise x2),float+noise-aug,32,0.9716666666666667
+14,clean,QAT+noise-aug,3,0.965
+14,shifted(noise x2),QAT+noise-aug,3,0.9416666666666667
+15,clean,float,32,0.9883333333333333
+15,shifted(noise x2),float,32,0.37
+15,clean,PTQ,8,0.9883333333333333
+15,shifted(noise x2),PTQ,8,0.37166666666666665
+15,clean,PTQ,6,0.9883333333333333
+15,shifted(noise x2),PTQ,6,0.36
+15,clean,PTQ,4,0.985
+15,shifted(noise x2),PTQ,4,0.4166666666666667
+15,clean,PTQ,3,0.9766666666666667
+15,shifted(noise x2),PTQ,3,0.34833333333333333
+15,clean,PTQ,2,0.675
+15,shifted(noise x2),PTQ,2,0.3933333333333333
+15,clean,QAT,4,0.99
+15,shifted(noise x2),QAT,4,0.265
+15,clean,QAT,3,0.9916666666666667
+15,shifted(noise x2),QAT,3,0.305
+15,clean,QAT,2,0.9883333333333333
+15,shifted(noise x2),QAT,2,0.49166666666666664
+15,clean,float+noise-aug,32,0.985
+15,shifted(noise x2),float+noise-aug,32,0.9666666666666667
+15,clean,QAT+noise-aug,3,0.9816666666666667
+15,shifted(noise x2),QAT+noise-aug,3,0.9383333333333334
+16,clean,float,32,0.9883333333333333
+16,shifted(noise x2),float,32,0.515
+16,clean,PTQ,8,0.99
+16,shifted(noise x2),PTQ,8,0.5116666666666667
+16,clean,PTQ,6,0.9883333333333333
+16,shifted(noise x2),PTQ,6,0.5116666666666667
+16,clean,PTQ,4,0.9866666666666667
+16,shifted(noise x2),PTQ,4,0.5316666666666666
+16,clean,PTQ,3,0.925
+16,shifted(noise x2),PTQ,3,0.5166666666666667
+16,clean,PTQ,2,0.23833333333333334
+16,shifted(noise x2),PTQ,2,0.25
+16,clean,QAT,4,0.985
+16,shifted(noise x2),QAT,4,0.5
+16,clean,QAT,3,0.9783333333333334
+16,shifted(noise x2),QAT,3,0.41
+16,clean,QAT,2,0.975
+16,shifted(noise x2),QAT,2,0.27666666666666667
+16,clean,float+noise-aug,32,0.9866666666666667
+16,shifted(noise x2),float+noise-aug,32,0.9766666666666667
+16,clean,QAT+noise-aug,3,0.985
+16,shifted(noise x2),QAT+noise-aug,3,0.9733333333333334
+17,clean,float,32,0.9933333333333333
+17,shifted(noise x2),float,32,0.25
+17,clean,PTQ,8,0.995
+17,shifted(noise x2),PTQ,8,0.25
+17,clean,PTQ,6,0.9916666666666667
+17,shifted(noise x2),PTQ,6,0.25
+17,clean,PTQ,4,0.99
+17,shifted(noise x2),PTQ,4,0.25
+17,clean,PTQ,3,0.9933333333333333
+17,shifted(noise x2),PTQ,3,0.25
+17,clean,PTQ,2,0.21166666666666667
+17,shifted(noise x2),PTQ,2,0.22833333333333333
+17,clean,QAT,4,0.99
+17,shifted(noise x2),QAT,4,0.25166666666666665
+17,clean,QAT,3,0.9933333333333333
+17,shifted(noise x2),QAT,3,0.25666666666666665
+17,clean,QAT,2,0.9183333333333333
+17,shifted(noise x2),QAT,2,0.30333333333333334
+17,clean,float+noise-aug,32,0.99
+17,shifted(noise x2),float+noise-aug,32,0.9533333333333334
+17,clean,QAT+noise-aug,3,0.995
+17,shifted(noise x2),QAT+noise-aug,3,0.9516666666666667
+18,clean,float,32,0.9866666666666667
+18,shifted(noise x2),float,32,0.25333333333333335
+18,clean,PTQ,8,0.9883333333333333
+18,shifted(noise x2),PTQ,8,0.25333333333333335
+18,clean,PTQ,6,0.99
+18,shifted(noise x2),PTQ,6,0.25333333333333335
+18,clean,PTQ,4,0.985
+18,shifted(noise x2),PTQ,4,0.25166666666666665
+18,clean,PTQ,3,0.97
+18,shifted(noise x2),PTQ,3,0.31666666666666665
+18,clean,PTQ,2,0.625
+18,shifted(noise x2),PTQ,2,0.295
+18,clean,QAT,4,0.9866666666666667
+18,shifted(noise x2),QAT,4,0.255
+18,clean,QAT,3,0.985
+18,shifted(noise x2),QAT,3,0.25666666666666665
+18,clean,QAT,2,0.9433333333333334
+18,shifted(noise x2),QAT,2,0.26166666666666666
+18,clean,float+noise-aug,32,0.9783333333333334
+18,shifted(noise x2),float+noise-aug,32,0.9566666666666667
+18,clean,QAT+noise-aug,3,0.95
+18,shifted(noise x2),QAT+noise-aug,3,0.9366666666666666
+19,clean,float,32,0.995
+19,shifted(noise x2),float,32,0.30666666666666664
+19,clean,PTQ,8,0.995
+19,shifted(noise x2),PTQ,8,0.305
+19,clean,PTQ,6,0.995
+19,shifted(noise x2),PTQ,6,0.3016666666666667
+19,clean,PTQ,4,0.9933333333333333
+19,shifted(noise x2),PTQ,4,0.3016666666666667
+19,clean,PTQ,3,0.97
+19,shifted(noise x2),PTQ,3,0.25
+19,clean,PTQ,2,0.7266666666666667
+19,shifted(noise x2),PTQ,2,0.49333333333333335
+19,clean,QAT,4,0.9916666666666667
+19,shifted(noise x2),QAT,4,0.34833333333333333
+19,clean,QAT,3,0.9866666666666667
+19,shifted(noise x2),QAT,3,0.315
+19,clean,QAT,2,0.9883333333333333
+19,shifted(noise x2),QAT,2,0.675
+19,clean,float+noise-aug,32,0.9816666666666667
+19,shifted(noise x2),float+noise-aug,32,0.9466666666666667
+19,clean,QAT+noise-aug,3,0.97
+19,shifted(noise x2),QAT+noise-aug,3,0.9533333333333334
